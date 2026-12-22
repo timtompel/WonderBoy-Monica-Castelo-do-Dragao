@@ -1,0 +1,57 @@
+WONDER BOY & MONICA NO CASTELO DO DRAGAO - Master System (hack)
+Versao 1.1 - 21/12/2026
+Capa assinada: Targino.SocialMedia
+
+O QUE E
+Um jogo so, numa ROM so: Wonder Boy in Monster Land (versao
+americana) e Monica no Castelo do Dragao (versao brasileira)
+juntos, com tela de titulo nova. Na tela de titulo voce escolhe
+o personagem e o nivel de dificuldade.
+
+- BOOK: sprite original, textos em ingles.
+- MONICA: sprite da Monica com o Sansao, textos em portugues
+  da versao brasileira, com 7 erros de texto da epoca corrigidos.
+  Os sprites da Monica foram redesenhados por Emmanuel Targino.
+
+COMO USAR (importante)
+1. Voce precisa da ROM americana limpa de Wonder Boy in Monster
+   Land (Master System), com 262.144 bytes. A ROM NAO vem neste
+   pacote.
+2. Aplique o arquivo WonderBoy-Monica-no-Castelo-do-Dragao.ips
+   nessa ROM limpa, com um programa de aplicar patch IPS
+   (ex.: Lunar IPS no PC, ou um aplicador online).
+   Nao aplique por cima de uma ROM ja modificada.
+3. A ROM resultante fica com 524.288 bytes. Abra no seu emulador
+   favorito de Master System.
+
+COMO JOGAR
+- Na tela de titulo: cima/baixo escolhe BOOK ou MONICA.
+  Esquerda/direita escolhe EASY, MEDIUM ou HARD.
+  Botao 1 ou 2 comeca. O padrao e BOOK + MEDIUM.
+
+NIVEIS DE DIFICULDADE
+- EASY: 6 coracoes, dano recebido pela metade, ouro ganho em
+  dobro (teto de 8.999). Comprar item desconta so o preco.
+- MEDIUM: o jogo original (5 coracoes, dano e ouro originais).
+- HARD: 4 coracoes, dano recebido 150% (depois do calculo de
+  armadura, escudo e capacete), inimigos e chefes com o dobro
+  de vida (logica do Super Wonder Boy japones) e ouro ganho
+  pela metade (arredondado para cima, minimo 1). Precos das
+  lojas originais.
+- O bonus PERFECT no fim da fase so vem se terminar sem tomar
+  dano. Vale nos tres niveis.
+
+CONTEUDO DO PACOTE
+- WonderBoy-Monica-no-Castelo-do-Dragao.ips - o patch
+- capa.png - a capa do jogo
+- LEIA-ME.txt - este arquivo
+
+HISTORICO
+- v1.1 (21/12/2026): Hard estilo Super - inimigos e chefes com
+  vida dobrada e ouro ganho pela metade no nivel HARD.
+- v1.0 (21/12/2026): seletor BOOK/MONICA, tela de titulo nova,
+  niveis de dificuldade, textos corrigidos e sprites da Monica
+  redesenhados por Emmanuel Targino.
+
+Projeto de fa, sem fins comerciais. Wonder Boy e Monica
+pertencem aos seus respectivos donos.
