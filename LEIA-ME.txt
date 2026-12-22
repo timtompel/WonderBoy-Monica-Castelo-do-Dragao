@@ -1,5 +1,5 @@
 WONDER BOY & MONICA NO CASTELO DO DRAGAO - Master System (hack)
-Versao 1.1 - 21/12/2026
+Versao 1.1 - 22/12/2026
 Capa assinada: Targino.SocialMedia
 
 O QUE E
@@ -47,6 +47,8 @@ CONTEUDO DO PACOTE
 - LEIA-ME.txt - este arquivo
 
 HISTORICO
+- v1.1 (22/12/2026): numero da versao (V1.1) no canto
+  inferior direito da tela de titulo.
 - v1.1 (21/12/2026): Hard estilo Super - inimigos e chefes com
   vida dobrada e ouro ganho pela metade no nivel HARD.
 - v1.0 (21/12/2026): seletor BOOK/MONICA, tela de titulo nova,
